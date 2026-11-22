@@ -1,0 +1,13 @@
+{
+  "name": "sit725-3-2p-safehandover",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SIT725 Task 3.2P - Express GET API and Materialize UI",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
