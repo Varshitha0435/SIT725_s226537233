@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SIT725 Week 4: MongoDB-backed smart-device handover checklist using Express and Mongoose.">
+  <title>SafeHandover | Device Handover Basics</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <nav class="nav-main" aria-label="Main navigation">
+    <div class="nav-wrapper container">
+      <a href="#top" class="brand-logo">SafeHandover<span class="brand-dot">.</span></a>
+      <ul class="right">
+        <li><a href="#devices">Device guide</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header id="top" class="hero">
+    <div class="container hero-content">
+      <div class="hero-kicker">SIT725 · WEEK 4 DATABASE APPLICATION</div>
+      <h1>Before you hand it over,<br><span>know what to check.</span></h1>
+      <p class="hero-copy">A small database-backed guide for handing over smart-home devices. Choose a device, review checks and save your progress.</p>
+      <a href="#devices" class="btn-large hero-button">Browse devices</a>
+      <div class="hero-note">Classroom demonstration only. It does not scan devices or confirm security.</div>
+    </div>
+  </header>
+
+  <main>
+    <section id="devices" class="section container" aria-labelledby="devices-heading">
+      <div class="section-intro">
+        <div>
+          <span class="eyebrow">PRACTICAL HANDOVER GUIDE</span>
+          <h2 id="devices-heading">Start with the device</h2>
+          <p>Device records come from MongoDB through an Express API. Open a checklist, tick a step and refresh to see that your progress was saved.</p>
+        </div>
+        <div class="input-field search-wrap">
+          <input id="searchInput" type="search" placeholder="Search a device" aria-label="Search device names" autocomplete="off">
+        </div>
+      </div>
+      <div class="row" id="deviceCards" aria-live="polite">
+        <p class="loading-message">Loading devices from the server...</p>
+      </div>
+      <div id="emptyMessage" class="empty-state" hidden>No matching devices. Try a different search.</div>
+    </section>
+
+    <section class="how-it-works">
+      <div class="container three-steps">
+        <div><span class="step-number">01</span><strong>Choose a device</strong><p>Find a camera, hub, doorbell or lock.</p></div>
+        <div><span class="step-number">02</span><strong>Open the checks</strong><p>Tick a check when you have reviewed it.</p></div>
+        <div><span class="step-number">03</span><strong>Check official instructions</strong><p>Saved progress stays in MongoDB after refresh.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page-footer footer-main">
+    <div class="container">SIT725 Task 4.2P · SafeHandover example with Express, Materialize and MongoDB</div>
+  </footer>
+
+  <div id="deviceModal" class="modal" aria-labelledby="modalTitle">
+    <div class="modal-content">
+      <div class="eyebrow">DEVICE CHECKS</div>
+      <h4 id="modalTitle">Device</h4>
+      <p id="modalDescription"></p>
+      <ol id="modalChecks" class="check-list"></ol>
+      <p id="saveMessage" class="save-message" role="status" aria-live="polite"></p>
+      <p class="modal-disclaimer">These are general prompts. Always follow the official instructions for the exact model.</p>
+    </div>
+    <div class="modal-footer">
+      <a href="#!" class="modal-close waves-effect btn-flat">Close</a>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+  <script src="js/scripts.js"></script>
+</body>
+</html>
