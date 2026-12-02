@@ -1,0 +1,13 @@
+{
+  "name": "sit725-5-1p-books-catalogue",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SIT725 Task 5.1P - Books catalogue using MVC",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
