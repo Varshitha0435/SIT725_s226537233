@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIT725 Books Catalogue</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/script.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <h1>Books Catalogue developed by s226537233</h1>
+    <p>Click the button below to get all book items from the server:</p>
+    <button id="loadBooks" type="button">Get all books</button>
+    <p id="status" role="status" aria-live="polite"></p>
+    <section id="bookListSection" hidden>
+      <h2>Available books</h2>
+      <ul id="bookList"></ul>
+    </section>
+    <section id="bookDetails" hidden aria-live="polite">
+      <h2>Book details</h2>
+      <dl id="detailsList"></dl>
+    </section>
+  </main>
+</body>
+</html>
