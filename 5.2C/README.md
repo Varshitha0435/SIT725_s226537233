@@ -5,7 +5,7 @@ This builds on my SIT725 5.1P Books Catalogue. The five original book records ar
 ## Setup in VS Code
 
 1. Install Node.js and a local MongoDB Community Server if they are not installed already.
-2. Extract this folder and open **SIT725_5.2C_Books** in VS Code (File > Open Folder).
+2. Clone the SIT725 GitHub repository if it is not already on your computer. Open the **5.2C** folder in VS Code (File > Open Folder).
 3. Make sure the local MongoDB service is running on port `27017`.
 4. In the VS Code terminal, run `npm install`.
 5. Run `npm run seed` once. This inserts the five books. Re-running this command **replaces** the existing books in this assignment database.
