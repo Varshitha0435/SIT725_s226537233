@@ -1,8 +1,8 @@
 {
-  "name": "sit725-5-2c-books",
-  "version": "1.0.0",
-  "private": true,
-  "description": "SIT725 5.2C - Books catalogue using MVC and MongoDB",
+ "name": "sit725-5-3d-books",
+"version": "1.0.0",
+"private": true,
+"description": "SIT725 5.3D - Books catalogue with validation and safe writes",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
