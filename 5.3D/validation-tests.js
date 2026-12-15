@@ -230,7 +230,7 @@ async function run() {
     method: "POST",
     path: createPath,
     expected: 400,
-    body: ((id, ...rest) => rest)(validCreate()),
+    body: (({ id, ...rest }) => rest)(validCreate()),
     tags: ["CREATE_FAIL", "REQUIRED"]
   });
 
@@ -240,7 +240,7 @@ async function run() {
     method: "POST",
     path: createPath,
     expected: 400,
-    body: ((title, ...rest) => rest)(validCreate()),
+    body: (({ title, ...rest }) => rest)(validCreate()),
     tags: ["CREATE_FAIL", "REQUIRED"]
   });
 
@@ -250,7 +250,7 @@ async function run() {
     method: "POST",
     path: createPath,
     expected: 400,
-    body: ((author, ...rest) => rest)(validCreate()),
+    body: (({ author, ...rest }) => rest)(validCreate()),
     tags: ["CREATE_FAIL", "REQUIRED"]
   });
 
@@ -260,7 +260,7 @@ async function run() {
     method: "POST",
     path: createPath,
     expected: 400,
-    body: ((year, ...rest) => rest)(validCreate()),
+    body: (({ year, ...rest }) => rest)(validCreate()),
     tags: ["CREATE_FAIL", "REQUIRED"]
   });
 
@@ -270,7 +270,7 @@ async function run() {
     method: "POST",
     path: createPath,
     expected: 400,
-    body: ((genre, ...rest) => rest)(validCreate()),
+    body: (({ genre, ...rest }) => rest)(validCreate()),
     tags: ["CREATE_FAIL", "REQUIRED"]
   });
 
@@ -280,7 +280,7 @@ async function run() {
     method: "POST",
     path: createPath,
     expected: 400,
-    body: ((summary, ...rest) => rest)(validCreate()),
+    body: (({ summary, ...rest }) => rest)(validCreate()),
     tags: ["CREATE_FAIL", "REQUIRED"]
   });
 
@@ -290,7 +290,7 @@ async function run() {
     method: "POST",
     path: createPath,
     expected: 400,
-    body: ((price, ...rest) => rest)(validCreate()),
+    body: (({ price, ...rest }) => rest)(validCreate()),
     tags: ["CREATE_FAIL", "REQUIRED"]
   });
 
@@ -300,7 +300,7 @@ async function run() {
     method: "PUT",
     path: updatePath(uniqueId),
     expected: 400,
-    body: ((title, ...rest) => rest)(makeValidUpdate()),
+    body: (({ title, ...rest }) => rest)(makeValidUpdate()),
     tags: ["UPDATE_FAIL", "REQUIRED"]
   });
 
@@ -310,7 +310,7 @@ async function run() {
     method: "PUT",
     path: updatePath(uniqueId),
     expected: 400,
-    body: ((author, ...rest) => rest)(makeValidUpdate()),
+    body: (({ author, ...rest }) => rest)(makeValidUpdate()),
     tags: ["UPDATE_FAIL", "REQUIRED"]
   });
 
@@ -320,7 +320,7 @@ async function run() {
     method: "PUT",
     path: updatePath(uniqueId),
     expected: 400,
-    body: ((year, ...rest) => rest)(makeValidUpdate()),
+    body: (({ year, ...rest }) => rest)(makeValidUpdate()),
     tags: ["UPDATE_FAIL", "REQUIRED"]
   });
 
@@ -330,7 +330,7 @@ async function run() {
     method: "PUT",
     path: updatePath(uniqueId),
     expected: 400,
-    body: ((genre, ...rest) => rest)(makeValidUpdate()),
+    body: (({ genre, ...rest }) => rest)(makeValidUpdate()),
     tags: ["UPDATE_FAIL", "REQUIRED"]
   });
 
@@ -340,7 +340,7 @@ async function run() {
     method: "PUT",
     path: updatePath(uniqueId),
     expected: 400,
-    body: ((summary, ...rest) => rest)(makeValidUpdate()),
+    body: (({ summary, ...rest }) => rest)(makeValidUpdate()),
     tags: ["UPDATE_FAIL", "REQUIRED"]
   });
 
@@ -350,7 +350,7 @@ async function run() {
     method: "PUT",
     path: updatePath(uniqueId),
     expected: 400,
-    body: ((price, ...rest) => rest)(makeValidUpdate()),
+    body: (({ price, ...rest }) => rest)(makeValidUpdate()),
     tags: ["UPDATE_FAIL", "REQUIRED"]
   });
 
