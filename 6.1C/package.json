@@ -1,0 +1,22 @@
+{
+  "name": "sit725-week6-book-budget-checker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Small SIT725 Week 6 Express project for API and calculation testing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "mocha \"test/**/*.test.js\" --reporter spec"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "chai": "^4.5.0",
+    "mocha": "^11.0.0",
+    "supertest": "^7.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
